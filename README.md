@@ -1,1 +1,1 @@
-# Insurance-Q-A-AI-Assistant-RAG-
+Project Synopsis of Insurance policy Q&A AI Assitant(RAG) Project
